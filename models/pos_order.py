@@ -549,7 +549,12 @@ class PosOrder(models.Model):
         # 這個方法每次 sync_from_ui 都會被呼叫（包含草稿同步），傳進來的 state
         # 不能當成付款完成的證明，所以用 core 的 _is_pos_order_paid() 核對
         # amount_paid。沒付足的訂單維持待付款：不通知 KDS、不印廚房單。
-        unpaid = gated.filtered(lambda o: not o._is_pos_order_paid())
+        #
+        # 草稿同步（draft=True）一律不解除：自助點餐重送訂單時，這裡看到的
+        # amount_total 還是 client 填的值，controller 要等同步結束才用伺服器
+        # 的價格重算，這時比對金額沒有意義。付款完成的路徑（線上付款入帳、
+        # 櫃檯結帳、免費單）都是以 draft=False 進來。
+        unpaid = gated.filtered(lambda o: draft or not o._is_pos_order_paid())
         confirmed = gated - unpaid
         if confirmed:
             super(PosOrder, confirmed).write({'self_order_payment_status': 'paid'})
