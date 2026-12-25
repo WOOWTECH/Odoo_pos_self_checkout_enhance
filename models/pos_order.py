@@ -545,23 +545,29 @@ class PosOrder(models.Model):
         gated = self.filtered(
             lambda o: o.self_order_payment_status in ('pending_online', 'pending_counter')
         )
-        if gated:
-            super(PosOrder, gated).write({'self_order_payment_status': 'paid'})
-            for config in gated.config_id:
+        # 只有「已保存的付款紀錄付足訂單總額」的訂單才解除付款閘門。
+        # 這個方法每次 sync_from_ui 都會被呼叫（包含草稿同步），傳進來的 state
+        # 不能當成付款完成的證明，所以用 core 的 _is_pos_order_paid() 核對
+        # amount_paid。沒付足的訂單維持待付款：不通知 KDS、不印廚房單。
+        unpaid = gated.filtered(lambda o: not o._is_pos_order_paid())
+        confirmed = gated - unpaid
+        if confirmed:
+            super(PosOrder, confirmed).write({'self_order_payment_status': 'paid'})
+            for config in confirmed.config_id:
                 config.notify_synchronisation(
                     config.current_session_id.id,
                     self.env.context.get('login_number', 0)
                 )
                 config._notify('ORDER_STATE_CHANGED', {})
-            tables = gated.mapped('table_id')
+            tables = confirmed.mapped('table_id')
             if tables:
-                gated.send_table_count_notification(tables)
+                confirmed.send_table_count_notification(tables)
 
             # Auto-fire paid orders to kitchen after online payment.
             # Both meal and each mode: payment confirmation = send to kitchen.
             # Counter-payment orders don't reach here (handled by write()
             # override + manual staff "Order" button in POS frontend).
-            to_fire = gated.filtered(
+            to_fire = confirmed.filtered(
                 lambda o: not o.kds_sent_to_kitchen
                           and o.config_id.kds_enabled
             )
@@ -664,7 +670,10 @@ class PosOrder(models.Model):
                             order.name, e,
                         )
 
-        return super()._process_saved_order(draft)
+        # draft=False 時 core 會直接呼叫 action_pos_order_paid()；沒付足時它丟出的
+        # 例外只會被寫進 log，後面的出貨單等步驟照跑。待付款訂單沒付足就維持草稿，
+        # 等付款紀錄補齊後的下一次同步再完成。
+        return super()._process_saved_order(draft or bool(unpaid))
 
     def write(self, vals):
         """Update payment status when payment-gated orders become paid.
@@ -675,16 +684,28 @@ class PosOrder(models.Model):
         """
         completing = self.env['pos.order']
         if vals.get('state') in ('paid', 'done', 'invoiced'):
-            completing = self.filtered(
+            gated = self.filtered(
                 lambda o: o.self_order_payment_status in ('pending_online', 'pending_counter')
             )
+            # 待付款訂單沒付足時，不接受把 state 改成已付款：這些訂單的 state
+            # 維持 draft，其餘欄位照寫。同一批裡付足的與非待付款的訂單不受影響。
+            unpaid = gated.filtered(lambda o: not o._is_pos_order_paid())
+            if unpaid and len(unpaid) < len(self):
+                (self - unpaid).write(vals)
+                unpaid.write(dict(vals, state='draft'))
+                return True
+            if unpaid:
+                vals = dict(vals, state='draft')
+            completing = gated - unpaid
 
         res = super().write(vals)
 
         if completing:
-            # Update payment status for orders not already handled by _process_saved_order
+            # 付款狀態只在已保存的付款紀錄付足時才改成 paid；
+            # 寫進來的 state 本身不算付款完成的證明。
             still_pending = completing.filtered(
                 lambda o: o.self_order_payment_status != 'paid'
+                          and o._is_pos_order_paid()
             )
             if still_pending:
                 super(PosOrder, still_pending).write({'self_order_payment_status': 'paid'})
