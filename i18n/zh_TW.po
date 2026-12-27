@@ -6,57 +6,81 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-21 00:00+0000\n"
-"PO-Revision-Date: 2026-04-21 00:00+0000\n"
+"POT-Creation-Date: 2026-12-27 00:00+0000\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: Traditional Chinese\n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_TW\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_config.py:0
-msgid "Meal"
-msgstr "餐點"
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "(手機請加02)4128282"
+msgstr "(手機請加02)4128282"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_config.py:0
-msgid "Each Order"
-msgstr "整單"
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "/ + 7 chars (e.g. /ABC+123)"
+msgstr "/ 加 7 碼 (例: /ABC+123)"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
-msgid "Set either a Printer IP Address (local TCP) or a Cloud Relay URL (cloud mode)."
-msgstr "請設定出單機 IP 位址（本地 TCP）或雲端中繼網址（雲端模式）。"
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "/ABC+123"
+msgstr "/ABC+123"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
-msgid "The test print only supports the 'network ESC/POS printer' type."
-msgstr "測試列印僅支援「網路 ESC/POS 出單機」類型。"
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "/XXXXXXX (手機條碼)"
+msgstr "/XXXXXXX (手機條碼)"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
-msgid "Set either a Printer IP Address (local TCP) or a Cloud Relay URL (cloud mode) first."
-msgstr "請先設定出單機 IP 位址（本地 TCP）或雲端中繼網址（雲端模式）。"
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.xml:0
+msgid "09xx-xxx-xxx"
+msgstr "09xx-xxx-xxx"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
-msgid "Test print failed: %s"
-msgstr "測試列印失敗：%s"
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_pos_printer_form_escpos
+msgid "192.168.1.100 (local TCP only)"
+msgstr "192.168.1.100（僅限本地 TCP）"
 
 #. module: pos_self_order_enhancement
-#. odoo-python
-#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
-msgid "Test print sent"
-msgstr "測試列印已送出"
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "3~7 digits"
+msgstr "3~7 碼數字"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_printer__escpos_paper_width__58
+msgid "58 mm"
+msgstr "58 mm"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "8 digits"
+msgstr "8 碼數字"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_printer__escpos_paper_width__80
+msgid "80 mm"
+msgstr "80 mm"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.payment_confirm_extend
+msgid ""
+"<i class=\"fa fa-cutlery me-1\"/>\n"
+"                    Return to Ordering"
+msgstr ""
+"<i class=\"fa fa-cutlery me-1\"/>\n"
+"                    回到點餐頁面"
 
 #. module: pos_self_order_enhancement
 #. odoo-python
@@ -65,34 +89,377 @@ msgid "A test ticket has been sent to %s via %s. Check the printer."
 msgstr "測試票券已透過 %s 送至 %s，請確認出單機。"
 
 #. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
+msgid "Add to cart"
+msgstr "加入購物車"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_takeaway_counter
+msgid "Allow Counter Payment"
+msgstr "允許現場結帳"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__self_ordering_takeaway_allow_counter
+msgid "Allow Counter Payment for Takeaway (外帶允許現場結帳)"
+msgstr "外帶允許現場結帳"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_takeaway_counter
+msgid "Allow self-order takeaway customers to choose 'Pay at Counter'"
+msgstr "允許自助點餐的外帶客人選擇「現場結帳」"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
+msgid "Amount Paid:"
+msgstr "付款金額："
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__at_pickup
+msgid "At Pickup (已到店)"
+msgstr "已到店"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
+msgid "Auto: first network ESC/POS printer"
+msgstr "自動：使用第一台網路 ESC/POS 出單機"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.xml:0
+msgid "Available"
+msgstr "供應中"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__b2b
+msgid "B2B (統編)"
+msgstr "統編"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_b2b_print
+msgid "B2B Print Paper"
+msgstr "B2B 列印紙本"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Back to Home"
+msgstr "回到主頁"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_pos_printer_form_escpos
+msgid "Bearer token for cloud relay"
+msgstr "雲端中繼的 Bearer 權杖"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_proxy_api_key
+msgid ""
+"Bearer token sent to the cloud relay as Authorization: Bearer <key>. Only "
+"used when Cloud Relay URL is set. Stored server-side only; never exposed to "
+"POS frontend."
+msgstr ""
+"傳送給雲端中繼的 Bearer 權杖，格式為 Authorization: Bearer "
+"<key>。只有設定雲端中繼網址時才會使用。僅儲存在伺服器端，不會提供給 POS 前端。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__self_ordering_black_theme
+msgid "Black Button Theme (黑色按鈕主題)"
+msgstr "黑色按鈕主題"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_buyer_name
+msgid "Buyer Name (買方名稱)"
+msgstr "買方名稱"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_buyer_tax_id
+msgid "Buyer Tax ID (買方統編)"
+msgstr "買方統編"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
+msgid "Cancel"
+msgstr "取消"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__cancelled
+msgid "Cancelled (已取消)"
+msgstr "已取消"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_carrier_num
+msgid "Carrier Number (載具號碼)"
+msgstr "載具號碼"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_carrier_type
+msgid "Carrier Type (載具類型)"
+msgstr "載具類型"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/order_history_page/order_history_page.xml:0
+msgid "Checkout"
+msgstr "結帳付款"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Client ID"
+msgstr "用戶端 ID"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Client Secret"
+msgstr "用戶端密鑰"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/served_popup.xml:0
+msgid "Close"
+msgstr "關閉"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_proxy_api_key
+msgid "Cloud Relay API Key"
+msgstr "雲端中繼 API 金鑰"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_proxy_url
+msgid "Cloud Relay URL"
+msgstr "雲端中繼網址"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Company Name / 公司名稱"
+msgstr "公司名稱"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_res_config_settings
+msgid "Config Settings"
+msgstr "系統設定"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
+msgid "Connection to printer failed"
+msgstr "無法連線至出單機"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/landing_page/landing_page.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/order_history_page/order_history_page.xml:0
+msgid "Continue Ordering"
+msgstr "繼續點餐"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__self_order_payment_status
+msgid ""
+"Controls when POS/KDS is notified about self-order orders in pay-per-order "
+"mode."
+msgstr "在逐單付款模式下，控制何時將自助點餐的訂單通知 POS／KDS。"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
+msgid "Cooking"
+msgstr "製作中"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
+msgid ""
+"Could not reach the printer. Check that it is powered on, connected to the "
+"network, and that the IP address is correct."
+msgstr "無法連線至出單機，請確認出單機已開機、已連接網路，且 IP 位址正確。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__courier_assigned
+msgid "Courier Assigned (騎手已指派)"
+msgstr "騎手已指派"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_courier_name
+msgid "Courier Name (騎手姓名)"
+msgstr "騎手姓名"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_courier_phone
+msgid "Courier Phone (騎手電話)"
+msgstr "騎手電話"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Current Session"
+msgstr "本次加點"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
+msgid "Customer Changed Mind"
+msgstr "客人改變主意"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Customer ID"
+msgstr "客戶 ID"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__uber_delivery_address
+msgid "Customer delivery address for Uber Direct."
+msgstr "Uber Direct 外送的客人送達地址。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__delivered
+msgid "Delivered (已送達)"
+msgstr "已送達"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_delivery_address
+msgid "Delivery Address (送達地址)"
+msgstr "送達地址"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_delivery_fee
+msgid "Delivery Fee (外送費)"
+msgstr "外送費"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_delivery_status
+msgid "Delivery Status (配送狀態)"
+msgstr "配送狀態"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__donation
+msgid "Donation (捐贈)"
+msgstr "捐贈"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Donation / 捐贈"
+msgstr "捐贈"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__done
+msgid "Done"
+msgstr "完成"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__ecpay_einvoice_enabled
+msgid "E-Invoice (電子發票)"
+msgstr "電子發票"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__einvoice_printer_id
+msgid "E-Invoice Printer (電子發票印表機)"
+msgstr "電子發票印表機"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
+msgid "E-Invoice Printer / 電子發票印表機"
+msgstr "電子發票印表機"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__is_ecpay_installed
+msgid "ECPay Module Installed"
+msgstr "已安裝綠界模組"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
+msgid ""
+"ECPay credentials (MerchantID, HashKey, HashIV) are configured at the company level.\n"
+"                            <br/>\n"
+"                            綠界電子發票連線設定（特店編號、HashKey、HashIV）請至公司設定中設定。\n"
+"                            <br/>\n"
+"                            Path / 路徑: Settings &gt; Accounting &gt; ECPay 電子發票設定"
+msgstr ""
+"綠界連線資料以公司為單位設定。\n"
+"                            <br/>\n"
+"                            綠界電子發票連線設定（特店編號、HashKey、HashIV）請至公司設定中設定。\n"
+"                            <br/>\n"
+"                            路徑：設定 &gt; 會計 &gt; ECPay 電子發票設定"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__einvoice_printer_id
+msgid ""
+"ESC/POS printer used to print Taiwan 電子統一發票 receipts. If empty, the first "
+"network ESC/POS printer on this POS is used. Leave kitchen-routed printers "
+"(those with Printed Product Categories) unselected here so kitchen tickets "
+"and invoices land on separate devices."
+msgstr ""
+"用來列印台灣電子統一發票的 ESC/POS 出單機。留空時會使用此 POS 的第一台網路 ESC/POS "
+"出單機。請勿在此選擇廚房用的出單機（有設定列印產品類別者），讓廚房單與發票由不同機器印出。"
+
+#. module: pos_self_order_enhancement
 #. odoo-python
-#: code:addons/pos_self_order_enhancement/controllers/orders.py:0
-msgid "Order not found"
-msgstr "找不到訂單"
+#: code:addons/pos_self_order_enhancement/models/pos_config.py:0
+msgid "Each Order"
+msgstr "整單"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.js:0
-msgid "Remove item"
-msgstr "移除品項"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
+msgid "Edit"
+msgstr "編輯"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__en_route_dropoff
+msgid "En Route to Dropoff (配送中)"
+msgstr "配送中"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__en_route_pickup
+msgid "En Route to Pickup (前往取餐)"
+msgstr "前往取餐"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Enable Delivery / 啟用外送"
+msgstr "啟用外送"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
+msgid "Enable E-Invoice / 啟用電子發票"
+msgstr "啟用電子發票"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid ""
+"Enable Uber Direct delivery for self-order takeaway customers / 啟用 Uber "
+"Direct 外送服務"
+msgstr "啟用 Uber Direct 外送服務"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_enabled
+msgid "Enable Uber Direct delivery for self-order takeaway customers."
+msgstr "為自助點餐的外帶客人啟用 Uber Direct 外送。"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Environment / 環境"
+msgstr "環境"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_estimated_pickup
+msgid "Estimated Pickup (預計取餐時間)"
+msgstr "預計取餐時間"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/self_order_service.js:0
-msgid "Currency not configured"
-msgstr "幣別未設定"
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.js:0
+msgid "FIRE"
+msgstr "出餐"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "No amount to pay"
-msgstr "目前沒有待付款金額"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "Payment processing failed. Please try again or pay at counter."
-msgstr "付款處理失敗，請重試或選擇現場結帳"
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__failed
+msgid "Failed (失敗)"
+msgstr "失敗"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -103,32 +470,42 @@ msgstr "處理失敗，請再試一次。"
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "No order to pay"
-msgstr "沒有待付款的訂單"
+msgid "Failed to save invoice data. Please try again."
+msgstr "儲存發票資料失敗，請重試。"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "The current order cannot be paid (maybe it is already paid)."
-msgstr "此訂單無法付款（可能已經付款完成）。"
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/order_widget.xml:0
+msgid "General Note"
+msgstr "整單備註"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "Please enter mobile barcode"
-msgstr "請輸入手機條碼"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+msgid "Go to Payment"
+msgstr "前往付款"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_ir_http
+msgid "HTTP Routing"
+msgstr "HTTP 路由"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "Invalid mobile barcode format (e.g. /ABC+123)"
-msgstr "手機條碼格式錯誤 (例: /ABC+123)"
+#: code:addons/pos_self_order_enhancement/static/src/pos/floor_screen.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
+msgid "Hold"
+msgstr "暫停"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "Please enter love code"
-msgstr "請輸入愛心碼"
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_category__kds_hold_fire
+msgid "Hold & Fire"
+msgstr "暫停 & 出餐"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__in_progress
+msgid "In Progress"
+msgstr "製作中"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -139,8 +516,8 @@ msgstr "愛心碼格式錯誤 (3~7碼數字)"
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "Please enter tax ID"
-msgstr "請輸入統一編號"
+msgid "Invalid mobile barcode format (e.g. /ABC+123)"
+msgstr "手機條碼格式錯誤 (例: /ABC+123)"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -150,40 +527,19 @@ msgstr "統一編號格式錯誤 (8碼數字)"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
-msgid "Failed to save invoice data. Please try again."
-msgstr "儲存發票資料失敗，請重試。"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Invoice / 電子發票"
+msgstr "電子發票"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
-msgid "Wrong Item"
-msgstr "出錯"
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_invoice_number
+msgid "Invoice Number (發票號碼)"
+msgstr "發票號碼"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
-msgid "Undercooked"
-msgstr "未熟"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
-msgid "Customer Changed Mind"
-msgstr "客人改變主意"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
-msgid "Remake"
-msgstr "重做"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.js:0
-msgid "Invoice issued: %s"
-msgstr "發票開立成功：%s"
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_invoice_status
+msgid "Invoice Status"
+msgstr "發票狀態"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -194,302 +550,19 @@ msgstr "發票開立失敗：%s"
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.js:0
+msgid "Invoice issued: %s"
+msgstr "發票開立成功：%s"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.js:0
 msgid "Invoice print error: %s"
 msgstr "發票列印失敗：%s"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
-msgid "Connection to printer failed"
-msgstr "無法連線至出單機"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
-msgid "Could not reach the printer. Check that it is powered on, connected to the network, and that the IP address is correct."
-msgstr "無法連線至出單機，請確認出單機已開機、已連接網路，且 IP 位址正確。"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
-msgid "Printing failed"
-msgstr "列印失敗"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
-msgid "The printer received the job but could not print. Please check that the printer is powered on, connected to the network, and has paper loaded."
-msgstr "出單機已收到列印工作但無法列印，請確認出單機已開機、已連接網路，且紙張已裝妥。"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.js:0
-msgid "Sold Out (86):"
-msgstr "已售完 (86)："
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/product_card.xml:0
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.js:0
-msgid "Sold Out"
-msgstr "已售完"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.js:0
-msgid "Sold Out for QR Order, but available for staff order"
-msgstr "QR點餐已售完，但員工訂單仍可使用"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.js:0
-msgid "Available"
-msgstr "供應中"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/served_popup.js:0
-msgid "Ready to Serve"
-msgstr "備餐完成"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__kds_enabled
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_my_home_kds
-msgid "Kitchen Display"
-msgstr "廚房顯示螢幕"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__kds_access_token
-msgid "KDS Access Token"
-msgstr "KDS 存取令牌"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__kds_url
-msgid "KDS URL"
-msgstr "KDS 網址"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__ecpay_einvoice_enabled
-msgid "E-Invoice (電子發票)"
-msgstr "電子發票"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__ecpay_seller_tax_id
-msgid "Seller Tax ID (賣方統編)"
-msgstr "賣方統編"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__einvoice_printer_id
-msgid "E-Invoice Printer (電子發票印表機)"
-msgstr "電子發票印表機"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_state
-msgid "Kitchen Status"
-msgstr "廚房狀態"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_done_items
-msgid "KDS Done Items"
-msgstr "KDS 已完成品項"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_sent_to_kitchen
-msgid "Sent to Kitchen by Staff"
-msgstr "已由員工送至廚房"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_remake_data
-msgid "KDS Remake Data"
-msgstr "KDS 重做資料"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_fired_courses
-msgid "KDS Fired Courses"
-msgstr "KDS 出餐分類"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_served_items
-msgid "KDS Served Items"
-msgstr "KDS 已上菜品項"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__self_order_payment_status
-msgid "Self-Order Payment Status"
-msgstr "自助點餐付款狀態"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__ecpay_invoice_id
-msgid "統一發票"
-msgstr "統一發票"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_invoice_number
-msgid "Invoice Number (發票號碼)"
-msgstr "發票號碼"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_invoice_random_code
-msgid "Random Code (隨機碼)"
-msgstr "隨機碼"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_carrier_type
-msgid "Carrier Type (載具類型)"
-msgstr "載具類型"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_carrier_num
-msgid "Carrier Number (載具號碼)"
-msgstr "載具號碼"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_love_code
-msgid "Love Code (愛心碼)"
-msgstr "愛心碼"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_buyer_tax_id
-msgid "Buyer Tax ID (買方統編)"
-msgstr "買方統編"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_buyer_name
-msgid "Buyer Name (買方名稱)"
-msgstr "買方名稱"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_b2b_print
-msgid "B2B Print Paper"
-msgstr "B2B 列印紙本"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_invoice_status
-msgid "Invoice Status"
-msgstr "發票狀態"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_qrcode_left
-msgid "QR Code Left"
-msgstr "左側 QR Code"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_qrcode_right
-msgid "QR Code Right"
-msgstr "右側 QR Code"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_pos_barcode
-msgid "POS Barcode"
-msgstr "POS 條碼"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_printer_ip
-msgid "Printer IP Address"
-msgstr "出單機 IP 位址"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_paper_width
-msgid "Paper Width"
-msgstr "紙張寬度"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_proxy_url
-msgid "Cloud Relay URL"
-msgstr "雲端中繼網址"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_proxy_api_key
-msgid "Cloud Relay API Key"
-msgstr "雲端中繼 API 金鑰"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_printer_label
-msgid "Printer Label"
-msgstr "出單機標籤"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_product_product__is_sold_out
-msgid "Sold Out (86)"
-msgstr "已售完 (86)"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_category__kds_hold_fire
-msgid "Hold & Fire"
-msgstr "暫停 & 出餐"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_res_partner__portal_pos_config_ids
-msgid "Portal POS Configs"
-msgstr "Portal POS 設定"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__new
-msgid "New"
-msgstr "新訂單"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__in_progress
-msgid "In Progress"
-msgstr "製作中"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__done
-msgid "Done"
-msgstr "完成"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.xml:0
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__served
-msgid "Served"
-msgstr "已上菜"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__none
-msgid "No Payment Gate"
-msgstr "無付款閘門"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__pending_online
-msgid "Pending Online Payment"
-msgstr "等待線上付款"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__pending_counter
-msgid "Pending Counter Payment"
-msgstr "等待現場付款"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__paid
-msgid "Payment Confirmed"
-msgstr "付款已確認"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__print
-msgid "Print (列印)"
-msgstr "列印"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__mobile
-msgid "Mobile Barcode (手機條碼)"
-msgstr "手機條碼"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__donation
-msgid "Donation (捐贈)"
-msgstr "捐贈"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__b2b
-msgid "B2B (統編)"
-msgstr "統編"
-
-#. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_invoice_status__none
-msgid "None"
-msgstr "無"
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
+msgid "Issue 統一發票 via ECPay at point of sale / 在銷售點透過綠界開立統一發票"
+msgstr "在銷售點透過綠界開立統一發票"
 
 #. module: pos_self_order_enhancement
 #: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_invoice_status__issued
@@ -497,24 +570,136 @@ msgid "Issued (已開立)"
 msgstr "已開立"
 
 #. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_invoice_status__voided
-msgid "Voided (已作廢)"
-msgstr "已作廢"
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_category_form_kds_course
+msgid "Items in this category are held until staff fires them to the kitchen."
+msgstr "此分類的品項會被暫停，直到員工手動出餐至廚房。"
 
 #. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_printer__printer_type__network_escpos
-msgid "Use a network ESC/POS printer"
-msgstr "使用網路 ESC/POS 出單機"
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__kds_done_items
+msgid "JSON dict of line UUIDs marked as done on the KDS"
+msgstr "在 KDS 上標記為完成的明細 UUID（JSON 字典）"
 
 #. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_printer__escpos_paper_width__80
-msgid "80 mm"
-msgstr "80 mm"
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__kds_fired_courses
+msgid ""
+"JSON dict: {\"<category_id>\": true/false}. Tracks which category groups are"
+" fired."
+msgstr "JSON 字典：{\"<category_id>\": true/false}。記錄哪些分類已出餐。"
 
 #. module: pos_self_order_enhancement
-#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_printer__escpos_paper_width__58
-msgid "58 mm"
-msgstr "58 mm"
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__kds_served_items
+msgid ""
+"JSON dict: {\"<line_id>\": true}. Tracks which items have been served to the"
+" table."
+msgstr "JSON 字典：{\"<line_id>\": true}。記錄哪些品項已送上桌。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__kds_remake_data
+msgid "JSON: {\"<line_id>\": {\"count\": N, \"reason\": \"...\"}}"
+msgstr "JSON: {\"<line_id>\": {\"count\": N, \"reason\": \"...\"}}"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__kds_access_token
+msgid "KDS Access Token"
+msgstr "KDS 存取令牌"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_done_items
+msgid "KDS Done Items"
+msgstr "KDS 已完成品項"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_fired_courses
+msgid "KDS Fired Courses"
+msgstr "KDS 出餐分類"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_category_form_kds_course
+msgid "KDS Hold & Fire"
+msgstr "KDS 暫停 & 出餐"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_remake_data
+msgid "KDS Remake Data"
+msgstr "KDS 重做資料"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_served_items
+msgid "KDS Served Items"
+msgstr "KDS 已上菜品項"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__kds_url
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
+msgid "KDS URL"
+msgstr "KDS 網址"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__kds_enabled
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
+msgid "Kitchen Display"
+msgstr "廚房顯示螢幕"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
+msgid "Kitchen Display Screen (KDS)"
+msgstr "廚房顯示螢幕 (KDS)"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_state
+msgid "Kitchen Status"
+msgstr "廚房狀態"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_printer_ip
+msgid ""
+"LAN IP of the ESC/POS network printer (e.g., 192.168.1.100). Required for "
+"direct local TCP printing. Optional when Cloud Relay URL is set — in cloud "
+"mode the HA add-on at the shop knows its own target printer IP."
+msgstr ""
+"網路 ESC/POS 出單機的區域網路 IP（例如 192.168.1.100）。直接以本地 TCP "
+"列印時必填。已設定雲端中繼網址時可不填：雲端模式下，店內的 HA add-on 會自行知道目標出單機的 IP。"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Loading..."
+msgstr "載入中..."
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_love_code
+msgid "Love Code (愛心碼)"
+msgstr "愛心碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Love Code / 愛心碼"
+msgstr "愛心碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/served_popup.xml:0
+msgid "Mark as Served"
+msgstr "標記為已上菜"
+
+#. module: pos_self_order_enhancement
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_config.py:0
+msgid "Meal"
+msgstr "餐點"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__mobile
+msgid "Mobile Barcode (手機條碼)"
+msgstr "手機條碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Mobile Barcode / 手機條碼"
+msgstr "手機條碼"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -524,33 +709,126 @@ msgstr "我的訂單"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+msgid "My Orders"
+msgstr "我的訂單"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__new
+msgid "New"
+msgstr "新訂單"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/components/order_widget/order_widget.xml:0
+msgid "New Items"
+msgstr "新增品項"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__none
+msgid "No Payment Gate"
+msgstr "無付款閘門"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "No amount to pay"
+msgstr "目前沒有待付款金額"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "No order to pay"
+msgstr "沒有待付款的訂單"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_invoice_status__none
+msgid "None"
+msgstr "無"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_print_copies
+msgid "Number of copies to print for each job (1–10). Default is 1."
+msgstr "每次列印的份數（1–10），預設為 1。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_client_id
+msgid "OAuth 2.0 Client ID from Uber Developer Dashboard."
+msgstr "Uber 開發者後台提供的 OAuth 2.0 用戶端 ID。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_client_secret
+msgid "OAuth 2.0 Client Secret from Uber Developer Dashboard."
+msgstr "Uber 開發者後台提供的 OAuth 2.0 用戶端密鑰。"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+msgid "OK"
+msgstr "確定"
+
+#. module: pos_self_order_enhancement
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid "Only POS managers can print a test page."
+msgstr "只有 POS 管理員可以列印測試頁。"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_kanban_kds
+msgid "Open Kitchen Display Screen"
+msgstr "開啟廚房顯示螢幕"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_printer_label
+msgid ""
+"Optional label identifying this printer on the HA add-on side (e.g. "
+"\"kitchen\", \"invoice\"). Only used when Cloud Relay URL is set. Must match"
+" a label configured in the add-on's \"printers\" list. Leave empty for "
+"single-printer shops — the add-on will use its default printer."
+msgstr ""
+"選填。HA add-on 端用來辨識這台出單機的標籤（例如 \"kitchen\"、\"invoice\"）。只有設定雲端中繼網址時才會使用，且必須與 "
+"add-on 的 \"printers\" 清單中設定的標籤相同。只有一台出單機的店家請留空，add-on 會使用預設的出單機。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_proxy_url
+msgid ""
+"Optional. When set, print jobs are forwarded to this HTTPS URL (a local "
+"ESC/POS print proxy reachable from the Odoo server) instead of opening a "
+"direct TCP connection to the printer. Leave empty to keep the existing local"
+" TCP printing behavior. Example: https://print.myshop.com"
+msgstr ""
+"選填。設定後，列印工作會轉送到此 HTTPS 網址（Odoo 伺服器可連線到的本地 ESC/POS 列印代理），不再直接以 TCP "
+"連線到出單機。留空則維持原本的本地 TCP 列印方式。例如：https://print.myshop.com"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Order #"
+msgstr "第 # 次點餐"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
+msgid "Order Again"
+msgstr "再點一份"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/landing_page/landing_page.xml:0
 msgid "Order History"
 msgstr "歷史訂單"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/landing_page/landing_page.xml:0
-msgid "Continue Ordering"
-msgstr "繼續點餐"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
+msgid "Order Number:"
+msgstr "訂單編號："
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Select Payment Method"
-msgstr "選擇付款方式"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Payment"
-msgstr "付款"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Processing, please wait..."
-msgstr "處理中，請稍候..."
+msgid "Order Received!"
+msgstr "訂單已收到！"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -559,16 +837,32 @@ msgid "Order Summary"
 msgstr "訂單摘要"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Current Session"
-msgstr "本次加點"
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/controllers/orders.py:0
+msgid "Order not found"
+msgstr "找不到訂單"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Total"
-msgstr "總計"
+msgid "Order:"
+msgstr "訂單："
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
+msgid "Out of stock"
+msgstr "缺貨"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_pos_barcode
+msgid "POS Barcode"
+msgstr "POS 條碼"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_paper_width
+msgid "Paper Width"
+msgstr "紙張寬度"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -585,14 +879,13 @@ msgstr "至櫃台付款"
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Online Payment"
-msgstr "線上支付"
+msgid "Payment"
+msgstr "付款"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Back to Home"
-msgstr "回到主頁"
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__paid
+msgid "Payment Confirmed"
+msgstr "付款已確認"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -602,9 +895,153 @@ msgstr "付款錯誤"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
+msgid "Payment Successful!"
+msgstr "付款成功！"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "付款交易"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "Payment processing failed. Please try again or pay at counter."
+msgstr "付款處理失敗，請重試或選擇現場結帳"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__uber_delivery_status__pending
+msgid "Pending (等待中)"
+msgstr "等待中"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__pending_counter
+msgid "Pending Counter Payment"
+msgstr "等待現場付款"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__self_order_payment_status__pending_online
+msgid "Pending Online Payment"
+msgstr "等待線上付款"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_option_page/delivery_option_page.xml:0
+msgid "Pickup"
+msgstr "自取"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_pickup_address
+msgid "Pickup Address (取餐地址)"
+msgstr "取餐地址"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_pickup_name
+msgid "Pickup Name (取餐店名)"
+msgstr "取餐店名"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_pickup_phone
+msgid "Pickup Phone (取餐電話)"
+msgstr "取餐電話"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "Please enter love code"
+msgstr "請輸入愛心碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "Please enter mobile barcode"
+msgstr "請輸入手機條碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "Please enter tax ID"
+msgstr "請輸入統一編號"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Retry"
-msgstr "重試"
+msgid "Please go to the counter to pay."
+msgstr "請前往櫃台付款"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+msgid "Please proceed to payment."
+msgstr "請前往付款頁面完成結帳"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_pos_category
+msgid "Point of Sale Category"
+msgstr "POS 類別"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "POS 設定"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "POS 訂單"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_pos_printer
+msgid "Point of Sale Printer"
+msgstr "POS 印表機"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_pos_session
+msgid "Point of Sale Session"
+msgstr "POS 操作時段"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_carrier_type__print
+msgid "Print (列印)"
+msgstr "列印"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_print_copies
+msgid "Print Copies"
+msgstr "列印份數"
+
+#. module: pos_self_order_enhancement
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid "Print Copies must be between 1 and 10."
+msgstr "列印份數必須介於 1 到 10 之間。"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_pos_printer_form_escpos
+msgid "Print test page"
+msgstr "列印測試頁"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_printer_ip
+msgid "Printer IP Address"
+msgstr "出單機 IP 位址"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_printer_label
+msgid "Printer Label"
+msgstr "出單機標籤"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__printer_type
+msgid "Printer Type"
+msgstr "印表機類型"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
+msgid "Printing failed"
+msgstr "列印失敗"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -615,56 +1052,293 @@ msgstr "付款處理中..."
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Order Received!"
-msgstr "訂單已收到！"
+msgid "Processing, please wait..."
+msgstr "處理中，請稍候..."
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_product_product
+msgid "Product Variant"
+msgstr "產品款式"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
+msgid "Product image"
+msgstr "產品圖片"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_config__uber_direct_env__production
+msgid "Production (正式)"
+msgstr "正式"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_qrcode_left
+msgid "QR Code Left"
+msgstr "左側 QR Code"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_qrcode_right
+msgid "QR Code Right"
+msgstr "右側 QR Code"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/product_page/product_page.xml:0
+msgid "Quantity select"
+msgstr "選擇數量"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_quote_id
+msgid "Quote ID (報價 ID)"
+msgstr "報價 ID"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__tw_invoice_random_code
+msgid "Random Code (隨機碼)"
+msgstr "隨機碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
+msgid "Ready"
+msgstr "備餐完成"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/served_popup.js:0
+msgid "Ready to Serve"
+msgstr "備餐完成"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
+msgid "Real-time kitchen order display on any browser"
+msgstr "在任何瀏覽器即時顯示廚房訂單"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
+msgid "Reason:"
+msgstr "原因："
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
+msgid "Regenerate Token"
+msgstr "重新產生令牌"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
+msgid "Remake"
+msgstr "重做"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.js:0
+msgid "Remove item"
+msgstr "移除品項"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_black_theme
+msgid ""
+"Render self-order buttons and highlights in black instead of the default "
+"purple"
+msgstr "自助點餐的按鈕與醒目標示改用黑色，不使用預設的紫色"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Please go to the counter to pay."
-msgstr "請前往櫃台付款"
+msgid "Retry"
+msgstr "重試"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_config__uber_direct_env__sandbox
+msgid "Sandbox (測試)"
+msgstr "測試"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Order:"
-msgstr "訂單："
+msgid "Select Payment Method"
+msgstr "選擇付款方式"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
+msgid "Select items to send back:"
+msgstr "選擇要退回的品項："
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_black_theme
+msgid "Self-Order Black Buttons"
+msgstr "自助點餐黑色按鈕"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__self_order_payment_status
+msgid "Self-Order Payment Status"
+msgstr "自助點餐付款狀態"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__ecpay_seller_tax_id
+msgid "Seller Tax ID (賣方統編)"
+msgstr "賣方統編"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
+msgid "Send Back"
+msgstr "退回廚房"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
+msgid "Send Back to Kitchen"
+msgstr "退回廚房"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__kds_sent_to_kitchen
+msgid "Sent to Kitchen by Staff"
+msgstr "已由員工送至廚房"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.xml:0
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__kds_state__served
+msgid "Served"
+msgstr "已上菜"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_square_ticket
+msgid ""
+"Server-rendered kitchen tickets are padded so the image is at least as tall "
+"as it is wide; short orders print as a square block instead of a thin slip. "
+"Existing printers upgraded from 18.0.2.1.0 or earlier are switched on by the"
+" migration."
+msgstr ""
+"由伺服器產生的廚房單會補上留白，讓圖片高度至少等於寬度；品項少的訂單會印成正方形，不會只有細細一條。從 18.0.2.1.0 "
+"或更早版本升級的既有出單機，升級時會自動開啟此選項。"
+
+#. module: pos_self_order_enhancement
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid ""
+"Set either a Printer IP Address (local TCP) or a Cloud Relay URL (cloud "
+"mode) first."
+msgstr "請先設定出單機 IP 位址（本地 TCP）或雲端中繼網址（雲端模式）。"
+
+#. module: pos_self_order_enhancement
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid ""
+"Set either a Printer IP Address (local TCP) or a Cloud Relay URL (cloud "
+"mode)."
+msgstr "請設定出單機 IP 位址（本地 TCP）或雲端中繼網址（雲端模式）。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__kds_sent_to_kitchen
+msgid "Set to True when FOH staff clicks the Order button to send to kitchen"
+msgstr "外場人員按下「訂單」按鈕送單到廚房時設為 True"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_webhook_signing_key
+msgid ""
+"Signing Key of the Uber Direct webhook (Uber Developer Dashboard > "
+"Webhooks). Every webhook call is verified against it (HMAC-SHA256 of the "
+"request body in x-uber-signature); without it delivery status updates from "
+"Uber are rejected."
+msgstr ""
+"Uber Direct Webhook 的簽章金鑰（Uber 開發者後台 > Webhooks）。每次 Webhook "
+"呼叫都會以此金鑰驗證（x-uber-signature 為請求內容的 HMAC-SHA256）；未設定時，會拒絕 Uber 傳來的配送狀態更新。"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.xml:0
+msgid "Sold Out"
+msgstr "已售完"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_product_product__is_sold_out
+msgid "Sold Out (86)"
+msgstr "已售完 (86)"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_info_popup.xml:0
+msgid "Sold Out (86):"
+msgstr "已售完 (86)："
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/control_buttons_sold_out.xml:0
+msgid "Sold Out Management"
+msgstr "產品售完管理"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_printer__escpos_square_ticket
+msgid "Square Kitchen Ticket (正方形廚房單)"
+msgstr "正方形廚房單"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_pickup_address
+msgid "Store address used as pickup location for Uber Direct deliveries."
+msgstr "Uber Direct 外送的取餐地點，填寫店家地址。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_pickup_name
+msgid "Store name shown to Uber courier."
+msgstr "顯示給 Uber 騎手的店名。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_pickup_phone
+msgid "Store phone for Uber courier to contact."
+msgstr "供 Uber 騎手聯絡的店家電話。"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.xml:0
+msgid "Subtotal:"
+msgstr "小計："
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
+msgid "Taiwan E-Invoice (電子發票)"
+msgstr "台灣電子發票"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_takeaway_counter
+msgid "Takeaway Counter Payment"
+msgstr "外帶現場結帳"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_res_config_settings__pos_self_ordering_takeaway_url
+msgid "Takeaway Self-Order URL (外賣自助連結)"
+msgstr "外賣自助連結"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Total:"
-msgstr "總計："
+msgid "Tax ID / 統一編號"
+msgstr "統一編號"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Order #"
-msgstr "第 # 次點餐"
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_product_product__is_sold_out
+msgid "Temporarily mark as sold out. Auto-resets when POS session closes."
+msgstr "暫時標記為售完，POS 操作時段結束時會自動恢復。"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
-msgid "Loading..."
-msgstr "載入中..."
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid "Test print failed: %s"
+msgstr "測試列印失敗：%s"
 
 #. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
-msgid "Payment Successful!"
-msgstr "付款成功！"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
-msgid "Order Number:"
-msgstr "訂單編號："
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
-msgid "Amount Paid:"
-msgstr "付款金額："
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid "Test print sent"
+msgstr "測試列印已送出"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -674,45 +1348,180 @@ msgstr "感謝您的惠顧"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
-msgid "Your food is being prepared"
-msgstr "餐點準備中，請稍候"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.js:0
+msgid "The current order cannot be paid (maybe it is already paid)."
+msgstr "此訂單無法付款（可能已經付款完成）。"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
-msgid "Order Again"
-msgstr "再點一份"
+#: code:addons/pos_self_order_enhancement/static/src/printer/escpos_network_printer.js:0
+msgid ""
+"The printer received the job but could not print. Please check that the "
+"printer is powered on, connected to the network, and has paper loaded."
+msgstr "出單機已收到列印工作但無法列印，請確認出單機已開機、已連接網路，且紙張已裝妥。"
+
+#. module: pos_self_order_enhancement
+#. odoo-python
+#: code:addons/pos_self_order_enhancement/models/pos_printer.py:0
+msgid "The test print only supports the 'network ESC/POS printer' type."
+msgstr "測試列印僅支援「網路 ESC/POS 出單機」類型。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_printer__escpos_paper_width
+msgid "Thermal paper width. Affects image scaling for the receipt."
+msgstr "感熱紙寬度，會影響收據圖片的縮放。"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/order_history_page/order_history_page.xml:0
-msgid "Checkout"
-msgstr "結帳付款"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Total"
+msgstr "總計"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-msgid "Your order has been sent to the kitchen."
-msgstr "餐點已送至廚房準備中"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Total:"
+msgstr "總計："
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_tracking_url
+msgid "Tracking URL (追蹤連結)"
+msgstr "追蹤連結"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__uber_delivery_id
+msgid "Uber Delivery ID"
+msgstr "Uber 配送 ID"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model,name:pos_self_order_enhancement.model_uber_direct
+msgid "Uber Direct API Client"
+msgstr "Uber Direct API 用戶端"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_client_id
+msgid "Uber Direct Client ID"
+msgstr "Uber Direct 用戶端 ID"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_client_secret
+msgid "Uber Direct Client Secret"
+msgstr "Uber Direct 用戶端密鑰"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_customer_id
+msgid "Uber Direct Customer ID"
+msgstr "Uber Direct 客戶 ID"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_customer_id
+msgid "Uber Direct Customer ID (organization identifier)."
+msgstr "Uber Direct 客戶 ID（組織識別碼）。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_enabled
+msgid "Uber Direct Delivery (Uber Direct 外送)"
+msgstr "Uber Direct 外送"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_env
+msgid "Uber Direct Environment"
+msgstr "Uber Direct 環境"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_config__uber_direct_webhook_signing_key
+msgid "Uber Direct Webhook Signing Key (Webhook 簽章金鑰)"
+msgstr "Uber Direct Webhook 簽章金鑰"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__uber_delivery_fee
+msgid "Uber Direct delivery fee charged to customer."
+msgstr "向客人收取的 Uber Direct 外送費。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__uber_delivery_id
+msgid "Uber Direct delivery identifier."
+msgstr "Uber Direct 配送識別碼。"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Uber Direct 外送"
+msgstr "Uber Direct 外送"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-msgid "Please proceed to payment."
-msgstr "請前往付款頁面完成結帳"
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
+msgid "Undercooked"
+msgstr "未熟"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__uber_direct_env
+msgid "Use Sandbox for development/testing, Production for live orders."
+msgstr "開發或測試時使用「測試」，實際營業的訂單使用「正式」。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_printer__printer_type__network_escpos
+msgid "Use a network ESC/POS printer"
+msgstr "使用網路 ESC/POS 出單機"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields.selection,name:pos_self_order_enhancement.selection__pos_order__tw_invoice_status__voided
+msgid "Voided (已作廢)"
+msgstr "已作廢"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "Webhook Signing Key"
+msgstr "Webhook 簽章金鑰"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_order__tw_b2b_print
+msgid "When carrier type is B2B, whether to print a paper invoice"
+msgstr "載具類型為統編時，是否列印紙本發票"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_category__kds_hold_fire
+msgid ""
+"When enabled, items in this category are held until fired by staff. When "
+"disabled, items fire immediately to the kitchen."
+msgstr "啟用時，此分類的品項會先暫停，直到員工出餐。停用時，品項會立即送至廚房。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__self_ordering_takeaway_allow_counter
+msgid ""
+"When enabled, self-order takeaway customers can choose 'Pay at Counter' in "
+"addition to online payment. When disabled (default), takeaway orders can "
+"only use online payment."
+msgstr "啟用時，自助點餐的外帶客人除了線上付款，也可以選擇「現場結帳」。停用時（預設），外帶訂單只能使用線上付款。"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_takeaway_counter
+msgid ""
+"When enabled, self-order takeaway customers see both \"Pay at Counter\"\n"
+"                            and \"Online Payment\". When disabled, takeaway is online-payment only\n"
+"                            (dine-in customers always see both options regardless of this flag)."
+msgstr ""
+"啟用時，自助點餐的外帶客人會同時看到「現場結帳」\n"
+"                            與「線上支付」。停用時，外帶只能線上付款\n"
+"                            （內用客人不受此設定影響，一律會看到兩個選項）。"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,help:pos_self_order_enhancement.field_pos_config__self_ordering_black_theme
+msgid ""
+"When enabled, the self-order frontend renders primary buttons, selected "
+"options and highlights in black instead of the default Odoo purple. Existing"
+" installations upgraded from 18.0.2.1.0 or earlier are switched on by the "
+"migration so their look stays the same."
+msgstr ""
+"啟用時，自助點餐頁面的主要按鈕、已選選項與醒目標示會以黑色顯示，不使用 Odoo 預設的紫色。從 18.0.2.1.0 "
+"或更早版本升級的既有系統，升級時會自動開啟，外觀維持不變。"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-msgid "Back to Order"
-msgstr "返回訂單"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-msgid "Go to Payment"
-msgstr "前往付款"
+#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.js:0
+msgid "Wrong Item"
+msgstr "出錯"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -722,45 +1531,9 @@ msgstr "您可以繼續點餐或前往「我的訂單」統一結帳"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-msgid "My Orders"
-msgstr "我的訂單"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-msgid "OK"
-msgstr "確定"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
-#: code:addons/pos_self_order_enhancement/static/src/pos/served_popup.xml:0
-msgid "Close"
-msgstr "關閉"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.payment_templates
-msgid "Return to Ordering"
-msgstr "回到點餐頁面"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.xml:0
-msgid "Sent to Counter"
-msgstr "已送出至櫃檯"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.xml:0
-msgid "New Items"
-msgstr "新增品項"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.xml:0
-msgid "Subtotal:"
-msgstr "小計："
+#: code:addons/pos_self_order_enhancement/static/src/app/components/order_widget/order_widget.xml:0
+msgid "Your Order"
+msgstr "您的訂單"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -770,83 +1543,31 @@ msgstr "您的選擇"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
-msgid "Edit"
-msgstr "編輯"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_success_page/payment_success_page.xml:0
+msgid "Your food is being prepared"
+msgstr "餐點準備中，請稍候"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
-msgid "Out of stock"
-msgstr "缺貨"
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/confirmation_page/confirmation_page.xml:0
+msgid "Your order has been sent to the kitchen."
+msgstr "餐點已送至廚房準備中"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_pos_printer_form_escpos
+msgid "e.g. kitchen / invoice (leave empty for single-printer shops)"
+msgstr "例如 kitchen / invoice（只有一台出單機時留空）"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_pos_printer_form_escpos
+msgid "https://print.myshop.com (leave empty for direct TCP)"
+msgstr "https://print.myshop.com（直接 TCP 連線時留空）"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/combo_page/combo_page.xml:0
-msgid "Add to cart"
-msgstr "加入購物車"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/floor_screen.xml:0
-msgid "Counter Pay"
-msgstr "現場結帳"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/floor_screen.xml:0
-#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
-msgid "Ready"
-msgstr "備餐完成"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/floor_screen.xml:0
-#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
-msgid "Hold"
-msgstr "暫停"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/orderline.xml:0
-msgid "Cooking"
-msgstr "製作中"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.xml:0
-msgid "FIRE"
-msgstr "出餐"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.xml:0
-msgid "Send Back"
-msgstr "退回廚房"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
-msgid "Send Back to Kitchen"
-msgstr "退回廚房"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
-msgid "Cancel"
-msgstr "取消"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
-msgid "Select items to send back:"
-msgstr "選擇要退回的品項："
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/send_back_popup.xml:0
-msgid "Reason:"
-msgstr "原因："
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/order_change_receipt.xml:0
+msgid "★ ORDER NOTE ★"
+msgstr "★ 訂單備註 ★"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
@@ -856,146 +1577,612 @@ msgstr "⚠ 退回重做 ⚠"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/order_change_receipt.xml:0
-msgid "★ ORDER NOTE ★"
-msgstr "★ 訂單備註 ★"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
-msgid "Kitchen Display Screen (KDS)"
-msgstr "廚房顯示螢幕 (KDS)"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
-msgid "Real-time kitchen order display on any browser"
-msgstr "在任何瀏覽器即時顯示廚房訂單"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_kds
-msgid "Regenerate Token"
-msgstr "重新產生令牌"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
-msgid "Taiwan E-Invoice (電子發票)"
-msgstr "台灣電子發票"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_einvoice
-msgid "Enable E-Invoice / 啟用電子發票"
-msgstr "啟用電子發票"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_dashboard_kds
-msgid "Open Kitchen Display Screen"
-msgstr "開啟廚房顯示螢幕"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_pos_printer_form_escpos
-msgid "Print test page"
-msgstr "列印測試頁"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_category_form_kds_course
-msgid "KDS Hold & Fire"
-msgstr "KDS 暫停 & 出餐"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_category_form_kds_course
-msgid "Items in this category are held until staff fires them to the kitchen."
-msgstr "此分類的品項會被暫停，直到員工手動出餐至廚房。"
+#: code:addons/pos_self_order_enhancement/static/src/pos/floor_screen.xml:0
+msgid "備餐完成"
+msgstr "備餐完成"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/served_popup.xml:0
-msgid "Mark as Served"
-msgstr "標記為已上菜"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/order_widget.xml:0
-msgid "General Note"
-msgstr "整單備註"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_my_home_pos
-msgid "Point of Sale"
-msgstr "銷售點"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_pos_picker
-msgid "Choose a shop"
-msgstr "選擇店鋪"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_pos_picker
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_kds_picker
-msgid "My Account"
-msgstr "我的帳戶"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_pos_picker
-msgid "Select which POS shop to open."
-msgstr "選擇要開啟的 POS 店鋪。"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_kds_picker
-msgid "Choose a kitchen display"
-msgstr "選擇廚房顯示螢幕"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_kds_picker
-msgid "Select which Kitchen Display to open."
-msgstr "選擇要開啟的廚房顯示螢幕。"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.portal_my_home_pos
-msgid "Portal POS"
-msgstr "Portal POS"
-
-#. module: pos_self_order_enhancement
-#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.view_partner_form_portal_pos
-msgid "Portal POS"
-msgstr "Portal POS"
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "兌獎若有疑義，請洽客服專線："
+msgstr "兌獎若有疑義，請洽客服專線："
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "%(floor)s - Table %(num)s"
-msgstr "%(floor)s - %(num)s 號桌"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "Table %(num)s"
-msgstr "%(num)s 號桌"
-
-#. module: pos_self_order_enhancement
-#. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "Dine-in Ordering"
+msgid "內用點餐"
 msgstr "內用點餐"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
-#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "Takeaway Ordering"
-msgstr "外帶點餐"
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "公司名稱 Company Name"
+msgstr "公司名稱"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "分鐘"
+msgstr "分鐘"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "列印"
+msgstr "列印"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "列印 / Print"
+msgstr "列印"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_option_page/delivery_option_page.js:0
+msgid "到店取餐"
+msgstr "到店取餐"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "區"
+msgstr "區"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "取餐地址"
+msgstr "取餐地址"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "取餐店名"
+msgstr "取餐店名"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_option_page/delivery_option_page.js:0
+msgid "取餐方式"
+msgstr "取餐方式"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_view_form_uber_direct
+msgid "取餐電話"
+msgstr "取餐電話"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "品名"
+msgstr "品名"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/product_card.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_card.xml:0
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "售完"
+msgstr "售完"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "單價"
+msgstr "單價"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "Dine In"
+msgid "堂食"
 msgstr "堂食"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "Take Out"
-msgstr "外賣"
+msgid "外帶點餐"
+msgstr "外帶點餐"
 
 #. module: pos_self_order_enhancement
 #. odoo-javascript
 #: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
-msgid "Enter"
+msgid "外賣"
+msgstr "外賣"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.res_config_settings_view_form_takeaway_url
+msgid "外賣自助連結"
+msgstr "外賣自助連結"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_option_page/delivery_option_page.js:0
+msgid "外送"
+msgstr "外送"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "外送地址"
+msgstr "外送地址"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "外送報價"
+msgstr "外送報價"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "已售完 ("
+msgstr "已售完 ("
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.xml:0
+msgid "已送出至櫃檯"
+msgstr "已送出至櫃檯"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "巷弄號樓"
+msgstr "巷弄號樓"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "愛心碼 Love Code (e.g. 168001)"
+msgstr "愛心碼 (例: 168001)"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "或請至 https://invoice.etax.nat.gov.tw/ 查詢"
+msgstr "或請至 https://invoice.etax.nat.gov.tw/ 查詢"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "所有品項"
+msgstr "所有品項"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "手機條碼"
+msgstr "手機條碼"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "捐贈"
+msgstr "捐贈"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "搜尋產品..."
+msgstr "搜尋產品..."
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "支援信用卡"
+msgstr "支援信用卡"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "收件人姓名"
+msgstr "收件人姓名"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "收件人電話"
+msgstr "收件人電話"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "數量"
+msgstr "數量"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/cart_page/cart_page.xml:0
+msgid "新增品項"
+msgstr "新增品項"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "有庫存"
+msgstr "有庫存"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "查詢中..."
+msgstr "查詢中..."
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "查詢中... Looking up..."
+msgstr "查詢中..."
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.xml:0
+msgid "查詢外送費用中..."
+msgstr "查詢外送費用中..."
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "查詢運費"
+msgstr "查詢運費"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "格式:25"
+msgstr "格式:25"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.xml:0
+msgid "此地址不在配送範圍內"
+msgstr "此地址不在配送範圍內"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/product_screen.js:0
+msgid "此產品已售完"
+msgstr "此產品已售完"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "沒有找到產品"
+msgstr "沒有找到產品"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "無法取得外送報價"
+msgstr "無法取得外送報價"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/floor_screen.xml:0
+msgid "現場結帳"
+msgstr "現場結帳"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/control_buttons_sold_out.xml:0
+msgid "產品售完管理"
+msgstr "產品售完管理"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "確認外送"
+msgstr "確認外送"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "稅　額"
+msgstr "稅　額"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "約"
+msgstr "約"
+
+#. module: pos_self_order_enhancement
+#: model:ir.model.fields,field_description:pos_self_order_enhancement.field_pos_order__ecpay_invoice_id
+msgid "統一發票 Record ID"
+msgstr "統一發票"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "統一編號 Tax ID (8 digits)"
+msgstr "統一編號 (8碼數字)"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "統編"
+msgstr "統編"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "網路連線失敗，請稍後再試"
+msgstr "網路連線失敗，請稍後再試"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "線上支付"
+msgstr "線上支付"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "縣市"
+msgstr "縣市"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "總　計"
+msgstr "總　計"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "總計:"
+msgstr "總計:"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_option_page/delivery_option_page.js:0
+msgid "自取"
+msgstr "自取"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
+msgid "號桌"
+msgstr "號桌"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "詳細地址"
+msgstr "詳細地址"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "課稅"
+msgstr "課稅"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "請輸入區"
+msgstr "請輸入區"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "請輸入收件人姓名"
+msgstr "請輸入收件人姓名"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "請輸入收件人電話"
+msgstr "請輸入收件人電話"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "請輸入詳細地址"
+msgstr "請輸入詳細地址"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "請輸入路段"
+msgstr "請輸入路段"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "請選擇縣市"
+msgstr "請選擇縣市"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "買方:"
+msgstr "買方:"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "賣方:"
+msgstr "賣方:"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "路段"
+msgstr "路段"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_address_page/delivery_address_page.js:0
+msgid "返回"
+msgstr "返回"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "返回修改地址"
+msgstr "返回修改地址"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "退貨時請攜帶本證明聯正本"
+msgstr "退貨時請攜帶本證明聯正本"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_option_page/delivery_option_page.js:0
+msgid "送餐到府"
+msgstr "送餐到府"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
+msgid "進入"
 msgstr "進入"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
+msgid "進入內用點餐"
+msgstr "進入內用點餐"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/eating_location_page/eating_location_page.js:0
+msgid "進入外帶點餐"
+msgstr "進入外帶點餐"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.xml:0
+#: model:product.template,name:pos_self_order_enhancement.product_product_delivery_fee_product_template
+msgid "配送費"
+msgstr "配送費"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "重新查詢"
+msgstr "重新查詢"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "金額"
+msgstr "金額"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "銷售額(應稅)"
+msgstr "銷售額(應稅)"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/sold_out_popup.xml:0
+msgid "關閉"
+msgstr "關閉"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "隨機碼:"
+msgstr "隨機碼:"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/payment_screen_einvoice.xml:0
+msgid "電子發票 E-Invoice"
+msgstr "電子發票"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/pos/overrides/tw_invoice_receipt.xml:0
+msgid "電子發票證明聯"
+msgstr "電子發票證明聯"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.js:0
+msgid "預估時間計算中"
+msgstr "預估時間計算中"
+
+#. module: pos_self_order_enhancement
+#. odoo-javascript
+#: code:addons/pos_self_order_enhancement/static/src/app/pages/delivery_quote_page/delivery_quote_page.xml:0
+msgid "預估送達時間"
+msgstr "預估送達時間"
+
+#. module: pos_self_order_enhancement
+#: model_terms:ir.ui.view,arch_db:pos_self_order_enhancement.pos_config_kanban_kds
+msgid "🍳 KDS"
+msgstr "🍳 KDS"
+
+#~ msgid "Currency not configured"
+#~ msgstr "幣別未設定"
+
+#~ msgid "Sold Out for QR Order, but available for staff order"
+#~ msgstr "QR點餐已售完，但員工訂單仍可使用"
+
+#~ msgid "統一發票"
+#~ msgstr "統一發票"
+
+#~ msgid "Portal POS Configs"
+#~ msgstr "Portal POS 設定"
+
+#~ msgid "Online Payment"
+#~ msgstr "線上支付"
+
+#~ msgid "Back to Order"
+#~ msgstr "返回訂單"
+
+#~ msgid "Return to Ordering"
+#~ msgstr "回到點餐頁面"
+
+#~ msgid "Sent to Counter"
+#~ msgstr "已送出至櫃檯"
+
+#~ msgid "Counter Pay"
+#~ msgstr "現場結帳"
+
+#~ msgid "Point of Sale"
+#~ msgstr "銷售點"
+
+#~ msgid "Choose a shop"
+#~ msgstr "選擇店鋪"
+
+#~ msgid "My Account"
+#~ msgstr "我的帳戶"
+
+#~ msgid "Select which POS shop to open."
+#~ msgstr "選擇要開啟的 POS 店鋪。"
+
+#~ msgid "Choose a kitchen display"
+#~ msgstr "選擇廚房顯示螢幕"
+
+#~ msgid "Select which Kitchen Display to open."
+#~ msgstr "選擇要開啟的廚房顯示螢幕。"
+
+#~ msgid "Portal POS"
+#~ msgstr "Portal POS"
+
+#~ msgid "%(floor)s - Table %(num)s"
+#~ msgstr "%(floor)s - %(num)s 號桌"
+
+#~ msgid "Table %(num)s"
+#~ msgstr "%(num)s 號桌"
+
+#~ msgid "Dine-in Ordering"
+#~ msgstr "內用點餐"
+
+#~ msgid "Takeaway Ordering"
+#~ msgstr "外帶點餐"
+
+#~ msgid "Dine In"
+#~ msgstr "堂食"
+
+#~ msgid "Take Out"
+#~ msgstr "外賣"
+
+#~ msgid "Enter"
+#~ msgstr "進入"
